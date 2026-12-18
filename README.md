@@ -1,74 +1,31 @@
-# Technical and Financial Analysis and Feasibility of Styrene Plant
+# Styrene Plant Design and Economic Feasibility
 
-## Overview
+**Academic project · December 2023 · Aspen HYSYS**
 
-This project presents a comprehensive technical and financial analysis of a Styrene production plant, focusing on process simulation, optimization, and economic feasibility. The study encompasses several key aspects of chemical plant design and analysis:
+A process simulation and techno-economic study of styrene production from ethylbenzene, examining reactor performance, separation design, recycling, and capital and operating costs.
 
-1. Reaction kinetics and equilibrium modeling of Styrene production from Ethylbenzene
-2. Detailed reactor design and analysis, including yield calculations, finding length with pressure drop using the Ergun equation, and catalyst characterization
-3. Sensitivity analysis of reactor performance with respect to temperature
-4. Optimization of distillation columns, including feed stage, temperature, and pressure to minimize condenser and reboiler duties
-5. Comparative analysis of plant efficiency in recycled and non-recycled feed modes
-6. Economic evaluation using the Lang method for cost estimation
+## Methods
 
-The project demonstrates the application of advanced chemical engineering principles, process simulation techniques, and economic analysis in the context of industrial-scale Styrene production.
+- Reaction kinetics and equilibrium calculations.
+- Reactor design, including pressure-drop analysis using the Ergun equation.
+- Temperature sensitivity and distillation operating-condition analysis.
+- Comparison of recycle and non-recycle process configurations.
+- Equipment sizing and economic estimation using the Lang method.
 
-This project showcases advanced capabilities in process design, simulation, optimization, and economic analysis of complex chemical engineering systems, demonstrating proficiency in industry-standard tools and methodologies.
+## Repository contents
 
-## Project Highlights
+| Path | Contents |
+| --- | --- |
+| [SIM/](SIM/) | Aspen HYSYS simulation files |
+| [MISC/](MISC/) | Equilibrium, equipment-sizing and costing spreadsheets |
+| [Simulation report](DOCS/report%28simulation%29.pdf) | Process modeling and analysis |
+| [Sizing and costing report](DOCS/report%28costing-sizing%29.pdf) | Equipment sizing and economics |
+| [DOCS/](DOCS/) | Original assignments and reports |
 
-- Comprehensive HYSYS simulation of a Styrene production plant
-- Detailed reactor modeling and optimization
-- Distillation column design and efficiency improvement
-- Comparative analysis of different plant configurations
-- Economic feasibility study using the Lang method
-- Overcoming simulation challenges for complex unit operations
+## Getting started
 
-## Repository Structure
+Review the two reports for the design basis and methodology. Open the .hsc cases in SIM/ with a compatible Aspen HYSYS installation and consult the spreadsheets in MISC/ for supporting calculations.
 
-This repository is organized into the following directories:
+## Context
 
-
-1. `/SIM`: Houses all Aspen HYSYS simulation files
-   - Complete simulation models of the Styrene plant
-   - Includes base case and optimized scenarios
-
-2. `/MISC`: Additional files related to the project
-   - Supplementary calculations
-   - Data sheets
-   - Other relevant materials
-
-3. `/DOCS`: Documentation and presentation materials
-   - Comprehensive project report
-   - Assignment details
-   - Visualizations, diagrams, and tables
-
-## Key Skills Demonstrated
-
-- Process Simulation (Aspen HYSYS)
-- Reactor Design and Optimization
-- Distillation Column Design
-- Sensitivity Analysis and Process Optimization
-- Economic Feasibility Analysis
-- Technical Report Writing
-- Problem-Solving in Complex Chemical Processes
-
-## How to Use This Repository
-
-1. Clone the repository to your local machine
-2. Open the Aspen HYSYS files in the `/SIM` folder to examine the simulation details
-3. Refer to the `/MISC` folder for additional calculations and data
-4. Review the comprehensive report and visualizations in the `/DOCS` folder
-
-## Future Work
-
-- Integration of more detailed kinetic models for side reactions
-- Exploration of alternative catalysts for improved Styrene yield
-- Life cycle assessment (LCA) of the Styrene production process
-- Investigation of heat integration opportunities for improved energy efficiency
-
-## Contact
-
-For any queries, feel free to reach out via email at [pooriamotahari@gmail.com](mailto:pooriamotahari@gmail.com) or through [GitHub](https://github.com/Pouria-MK).
-
----
+Completed as a Plant Design and Economics course project at Sharif University of Technology.
